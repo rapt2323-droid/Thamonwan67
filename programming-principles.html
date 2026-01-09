@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หลักการเขียนโปรแกรมเบื้องต้น - วิทยาการคำนวณ ม.1</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="mini-header" style="background: linear-gradient(135deg, #FF9A9E 0%, #FECFEF 99%, #FECFEF 100%);">
+        <div class="hero-content">
+            <h1>บทที่ 2: การเขียนโปรแกรมแบบบล็อก (Scratch)</h1>
+            <a href="index.html#sem2" class="nav-btn back-btn"><i class="fas fa-arrow-left"></i> กลับหน้าหลัก</a>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <!-- 1. Language & Program -->
+        <section class="detail-section">
+            <div class="section-title">
+                <h2>1. ความหมายของโปรแกรมและภาษาคอมพิวเตอร์</h2>
+            </div>
+            <div class="grid-2">
+                <div class="definition-box" style="margin-bottom: 0;">
+                    <h3>💻 โปรแกรม (Program)</h3>
+                    <p>ชุดคำสั่งที่เขียนขึ้นเพื่อสั่งให้คอมพิวเตอร์ทำงานตามที่เราต้องการ</p>
+                </div>
+                <div class="definition-box" style="margin-bottom: 0; border-left-color: #9c27b0;">
+                    <h3>🗣️ ภาษาคอมพิวเตอร์</h3>
+                    <p>ภาษาที่ใช้สื่อสารกับคอมพิวเตอร์ เช่น Python, C++, Java, Scatch</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Logic Structures -->
+        <section class="detail-section">
+            <div class="section-title">
+                <h2>2. โครงสร้างการทำงาน (Logic Structures)</h2>
+            </div>
+            <div class="grid-4">
+                <div class="component-card">
+                    <i class="fas fa-arrow-down icon-lg" style="color: #4facfe;"></i>
+                    <h4>ลำดับ (Sequence)</h4>
+                    <p>ทำทีละขั้นตอน จากบนลงล่าง ไม่ข้ามขั้นตอน</p>
+                </div>
+                <div class="component-card">
+                    <i class="fas fa-code-branch icon-lg" style="color: #f093fb;"></i>
+                    <h4>ทางเลือก (Selection)</h4>
+                    <p>ต้องตัดสินใจ (ใช่/ไม่ใช่) เพื่อเลือกทำอย่างใดอย่างหนึ่ง</p>
+                </div>
+                <div class="component-card">
+                    <i class="fas fa-sync-alt icon-lg" style="color: #43e97b;"></i>
+                    <h4>การทำซ้ำ (Repetition)</h4>
+                    <p>ทำคำสั่งเดิมซ้ำๆ จนกว่าจะครบตามเงื่อนไข (Loop)</p>
+                </div>
+                <div class="component-card">
+                    <i class="fas fa-robot icon-lg" style="color: #fa709a;"></i>
+                    <h4>อัลกอริทึม</h4>
+                    <p class="tooltip-container"
+                        data-tooltip="ตัวอย่าง: การต่อเลโก้ต้องเริ่มจากฐานขึ้นไป ถ้าข้ามขั้นตอนอาจจะพังได้!">
+                        ลำดับความคิดในการแก้ปัญหาอย่างเป็นขั้นตอน</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Flowchart -->
+        <section class="detail-section">
+            <div class="section-title">
+                <h2>3. การเขียนผังงาน (Flowchart)</h2>
+            </div>
+            <div class="grid-4 text-center">
+                <div class="usage-card" style="border: 2px solid #ddd; padding: 1rem;">
+                    <div
+                        style="width: 100px; height: 40px; background: #FFB7B2; border-radius: 20px; margin: 0 auto 1rem; line-height: 40px; font-weight: bold; color: #fff;">
+                        Start/End</div>
+                    <p>จุดเริ่มต้น / สิ้นสุด</p>
+                </div>
+                <div class="usage-card" style="border: 2px solid #ddd; padding: 1rem;">
+                    <div
+                        style="width: 100px; height: 40px; background: #7FBCFF; margin: 0 auto 1rem; line-height: 40px; font-weight: bold; color: #fff;">
+                        Process</div>
+                    <p>การปฏิบัติงาน</p>
+                </div>
+                <div class="usage-card" style="border: 2px solid #ddd; padding: 1rem;">
+                    <div
+                        style="width: 80px; height: 80px; background: #B5EAD7; transform: rotate(45deg); margin: 0 auto 1rem;">
+                    </div>
+                    <p style="margin-top: -10px;">การตัดสินใจ</p>
+                </div>
+                <div class="usage-card" style="border: 2px solid #ddd; padding: 1rem;">
+                    <!-- Parallelogram shape via CSS clip-path or skew is tricky, using simple box with text for simplicity or adjust style -->
+                    <div
+                        style="width: 100px; height: 40px; background: #fbd685; transform: skew(-20deg); margin: 0 auto 1rem; line-height: 40px; font-weight: bold; color: #555;">
+                        Input/Output</div>
+                    <p>รับ/แสดงผลข้อมูล</p>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <a href="https://kru-it.com/flowchart/" target="_blank" class="nav-btn" style="display: inline-block;">
+                    🧩 ศึกษาเพิ่มเติมเรื่องสัญลักษณ์ Flowchart (Kru-IT.com) <i class="fas fa-external-link-alt"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- 4. Algorithm in Life -->
+        <section class="detail-section">
+            <div class="section-title">
+                <h2>4. อัลกอริทึมในชีวิตประจำวัน</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="marker">ต้มบะหมี่กึ่งสำเร็จรูป 🍜</div>
+                    <div class="info">
+                        1. ต้มน้ำให้เดือด<br>
+                        2. ใส่บะหมี่ลงไปต้ม 3 นาที<br>
+                        3. เทเครื่องปรุง<br>
+                        4. คนให้เข้ากัน<br>
+                        5. รับประทาน
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="text-center">🍜 ผังงาน: การทำบะหมี่กึ่งสำเร็จรูปแบบแห้ง</h3>
+
+            <div class="flowchart-container">
+                <div class="flow-box flow-start">เริ่มต้น</div>
+                <div class="flow-arrow">⬇</div>
+                <div class="flow-box flow-process">ต้มน้ำให้เดือด</div>
+                <div class="flow-arrow">⬇</div>
+                <div class="flow-box flow-process">ใส่เส้นบะหมี่ลงไปต้ม 3 นาที</div>
+                <div class="flow-arrow">⬇</div>
+                <div class="flow-decision"><span>สุกไหม?</span></div>
+                <div class="flow-arrow" style="font-size:0.8rem; color:#555;">(ถ้าไม่จริง กลับไปต้มต่อ / ถ้าจริง ไปต่อ)
+                </div>
+                <div class="flow-arrow">⬇</div>
+                <div class="flow-box flow-process" style="background: #FF6B6B;">เทน้ำออกให้หมด</div>
+                <div class="flow-arrow">⬇</div>
+                <div class="flow-box flow-process">ใส่เครื่องปรุงแล้วคนให้เข้ากัน</div>
+                <div class="flow-arrow">⬇</div>
+                <div class="flow-box flow-end">รับประทาน</div>
+            </div>
+
+            <div class="analysis-box">
+                <h4>📊 วิเคราะห์การทำงาน</h4>
+                <p class="mt-3"><strong>โครงสร้างที่ใช้:</strong> ลำดับ (Sequence) + ทางเลือก (Loop/Decision
+                    ในการเช็คความสุก)</p>
+                <hr style="margin: 1rem 0; opacity: 0.3;">
+                <p><strong>✅ ข้อดีของการใช้ Flowchart:</strong></p>
+                <ul style="padding-left: 20px;">
+                    <li>ลำดับขั้นตอนชัดเจน ไม่สับสน</li>
+                    <li>ผู้อื่นสามารถทำตามได้ถูกต้องเหมือนกันทุกครั้ง</li>
+                    <li>ตรวจสอบหาข้อผิดพลาดได้ง่าย (เช่น ลืมเทน้ำออก เส้นก็จะอืด!)</li>
+                </ul>
+                <p class="mt-3"><strong>❌ ข้อเสีย:</strong></p>
+                <ul style="padding-left: 20px;">
+                    <li>อาจจะดูยุ่งยากสำหรับเรื่องง่ายๆ ที่ทำจนชินแล้ว</li>
+                </ul>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>วิชาวิทยาการคำนวณ ม.1 - ภาคเรียนที่ 2 บทที่ 1</p>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>วิทยาการคำนวณ ม.1 - Learning is Fun!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="hero-content">
+            <h1>วิทยาการคำนวณ ม.1</h1>
+            <p class="subtitle">เรียนรู้วิทยาการคำนวณ เทคโนโลยี และการเขียนโปรแกรม<br>ไปพร้อมกับความสนุก!</p>
+            <nav>
+                <a href="#sem1" class="nav-btn active" onclick="switchSemester('sem1')">ภาคเรียนที่ 1</a>
+                <a href="#sem2" class="nav-btn" onclick="switchSemester('sem2')">ภาคเรียนที่ 2</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <!-- Semester 1 Section -->
+        <section id="sem1" class="semester-section active">
+            <div class="semester-header">
+                <h2>📚 ภาคเรียนที่ 1: พื้นฐานและแนวคิด</h2>
+            </div>
+            <div class="grid">
+                <!-- Unit 1 -->
+                <a href="intro-computer.html" class="card card-link">
+                    <span class="card-icon">🖥️</span>
+                    <h3>บทที่ 1 ความรู้เบื้องต้นเกี่ยวกับ<br>คอมพิวเตอร์</h3>
+                    <div class="card-content">
+                        <ul>
+                            <li>ความหมายและประวัติของคอมพิวเตอร์</li>
+                            <li>องค์ประกอบของระบบ (ฮาร์ดแวร์, ซอฟต์แวร์, พีเพิลแวร์, ข้อมูล)</li>
+                            <li>ประเภทของคอมพิวเตอร์</li>
+                            <li>การใช้งานอย่างถูกวิธี</li>
+                        </ul>
+                        <div class="click-more">คลิกเพื่ออ่านเพิ่มเติม 👉</div>
+                    </div>
+                </a>
+
+                <!-- Unit 2 -->
+                <a href="computational-thinking.html" class="card card-link">
+                    <span class="card-icon">🧩</span>
+                    <h3>บทที่ 2 การคิดเชิงคำนวณ<br>(Computational Thinking)</h3>
+                    <div class="card-content">
+                        <ul>
+                            <li>Decomposition (แตกปัญหา)</li>
+                            <li>Pattern Recognition (หารูปแบบ)</li>
+                            <li>Abstraction (คิดเชิงนามธรรม)</li>
+                            <li>Algorithm (ออกแบบขั้นตอน)</li>
+                        </ul>
+                        <div class="click-more">คลิกเพื่ออ่านเพิ่มเติม 👉</div>
+                    </div>
+                </a>
+
+                <!-- Unit 3 -->
+                <a href="data-information.html" class="card card-link">
+                    <span class="card-icon">📊</span>
+                    <h3>บทที่ 3 ข้อมูลและสารสนเทศ</h3>
+                    <div class="card-content">
+                        <ul>
+                            <li>ความแตกต่าง ข้อมูล vs สารสนเทศ</li>
+                            <li>ประเภทของข้อมูล</li>
+                            <li>การรวบรวมและนำเสนอข้อมูล</li>
+                            <li>ความน่าเชื่อถือของแหล่งข้อมูล</li>
+                        </ul>
+                        <div class="click-more">คลิกเพื่ออ่านเพิ่มเติม 👉</div>
+                    </div>
+                </a>
+
+                <!-- Unit 4 -->
+                <a href="safety-ethics.html" class="card card-link">
+                    <span class="card-icon">🛡️</span>
+                    <h3>บทที่ 4 ความปลอดภัยและจริยธรรม</h3>
+                    <div class="card-content">
+                        <ul>
+                            <li>ภัยคุกคามและการป้องกัน</li>
+                            <li>มารยาทเน็ต (Netiquette)</li>
+                            <li>ลิขสิทธิ์ (Copyright)</li>
+                            <li>PDPA เบื้องต้น</li>
+                        </ul>
+                        <div class="click-more">คลิกเพื่ออ่านเพิ่มเติม 👉</div>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Quiz Zone -->
+            <div class="quiz-section-title">
+                <h2>📝 มุมทดสอบความรู้ (Quiz Zone) ภาคเรียนที่ 1</h2>
+            </div>
+            <div class="grid-2">
+                <!-- Midterm Quiz -->
+                <a href="quiz-page.html?type=midterm" class="card card-link quiz-card-style quiz-mid-bg">
+                    <span class="card-icon">📝</span>
+                    <h3>แบบทดสอบกลางภาค</h3>
+                    <div class="card-content">
+                        <ul>
+                            <li>เนื้อหา: บทที่ 1-2</li>
+                            <li>จำนวน: 20 ข้อ</li>
+                            <li>คะแนนเต็ม: 20 คะแนน</li>
+                        </ul>
+                        <div class="click-more" style="background: rgba(255,255,255,0.5);">คลิกเพื่อเริ่มทำข้อสอบ 👉
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Final Quiz -->
+                <a href="quiz-page.html?type=final" class="card card-link quiz-card-style quiz-final-bg">
+                    <span class="card-icon">🎓</span>
+                    <h3>แบบทดสอบปลายภาค</h3>
+                    <div class="card-content">
+                        <ul>
+                            <li>เนื้อหา: บทที่ 1-4</li>
+                            <li>จำนวน: 40 ข้อ</li>
+                            <li>คะแนนเต็ม: 40 คะแนน</li>
+                        </ul>
+                        <div class="click-more" style="background: rgba(255,255,255,0.5);">คลิกเพื่อเริ่มทำข้อสอบ 👉
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Semester 2 Section -->
+        <section id="sem2" class="semester-section">
+            <div class="semester-header">
+                <h2>🚀 ภาคเรียนที่ 2: การเขียนโปรแกรม</h2>
+            </div>
+            <div class="grid">
+                <!-- Unit 1 -->
+                <a href="programming-principles.html" class="card card-link">
+                    <span class="card-icon">💡</span>
+                    <h3>บทที่ 1 หลักการเขียนโปรแกรม</h3>
+                    <div class="card-content">
+                        <ul>
+                            <li>ภาษาคอมพิวเตอร์คืออะไร?</li>
+                            <li>โครงสร้าง: ลำดับ, ทางเลือก, ทำซ้ำ</li>
+                            <li>Flowchart เบื้องต้น</li>
+                            <li>อัลกอริทึมในชีวิตจริง</li>
+                        </ul>
+                        <div class="click-more">คลิกเพื่ออ่านเพิ่มเติม 👉</div>
+                    </div>
+                </a>
+
+                <!-- Unit 2 -->
+                <a href="block-programming.html" class="card card-link">
+                    <span class="card-icon">🐱</span>
+                    <h3>บทที่ 2 Block-based Programming</h3>
+                    <div class="card-content">
+                        <ul>
+                            <li>รู้จักโปรแกรม Scratch</li>
+                            <li>การสร้างรับ-ส่งข้อมูล</li>
+                            <li>เงื่อนไขและการวนซ้ำ</li>
+                            <li>สร้างเกมและแอนิเมชันง่ายๆ</li>
+                        </ul>
+                        <div class="click-more">คลิกเพื่ออ่านเพิ่มเติม 👉</div>
+                    </div>
+                </a>
+
+                <!-- Unit 3 -->
+                <a href="tech-application.html" class="card card-link">
+                    <span class="card-icon">🛠️</span>
+                    <h3>บทที่ 3 การประยุกต์ใช้เทคโนโลยี</h3>
+                    <div class="card-content">
+                        <ul>
+                            <li>แก้ปัญหาด้วยเทคโนโลยี</li>
+                            <li>ทำโครงงานขนาดเล็ก</li>
+                            <li>การนำเสนองาน</li>
+                            <li>เทคโนโลยีในอนาคต</li>
+                        </ul>
+                        <div class="click-more">คลิกเพื่ออ่านเพิ่มเติม 👉</div>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Quiz Zone Sem 2 -->
+            <div class="quiz-section-title">
+                <h2>📝 มุมทดสอบความรู้ (Quiz Zone) ภาคเรียนที่ 2</h2>
+            </div>
+            <div class="grid-2">
+                <!-- Midterm 2 Quiz -->
+                <a href="quiz-page.html?type=midterm2" class="card card-link quiz-card-style quiz-mid-bg">
+                    <span class="card-icon">📝</span>
+                    <h3>แบบทดสอบกลางภาค</h3>
+                    <div class="card-content">
+                        <ul>
+                            <li>เนื้อหา: บทที่ 1-2</li>
+                            <li>จำนวน: 20 ข้อ</li>
+                            <li>คะแนนเต็ม: 20 คะแนน</li>
+                        </ul>
+                        <div class="click-more" style="background: rgba(255,255,255,0.5);">คลิกเพื่อเริ่มทำข้อสอบ 👉
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Final 2 Quiz -->
+                <a href="quiz-page.html?type=final2" class="card card-link quiz-card-style quiz-final-bg">
+                    <span class="card-icon">🎓</span>
+                    <h3>แบบทดสอบปลายภาค</h3>
+                    <div class="card-content">
+                        <ul>
+                            <li>เนื้อหา: บทที่ 1-3</li>
+                            <li>จำนวน: 40 ข้อ</li>
+                            <li>คะแนนเต็ม: 40 คะแนน</li>
+                        </ul>
+                        <div class="click-more" style="background: rgba(255,255,255,0.5);">คลิกเพื่อเริ่มทำข้อสอบ 👉
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>สร้างสรรค์เพื่อการเรียนรู้วิชาวิทยาการคำนวณ ม.1 ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

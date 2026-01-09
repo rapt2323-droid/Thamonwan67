@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>การเขียนโปรแกรมแบบบล็อก - วิทยาการคำนวณ ม.1</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="mini-header" style="background: linear-gradient(135deg, #FF9A9E 0%, #FECFEF 99%, #FECFEF 100%);">
+        <div class="hero-content">
+            <h1>บทที่ 2: การเขียนโปรแกรมแบบบล็อก (Scratch)</h1>
+            <a href="index.html#sem2" class="nav-btn back-btn"><i class="fas fa-arrow-left"></i> กลับหน้าหลัก</a>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <!-- 1. Intro to Scratch -->
+        <section class="detail-section text-center">
+            <div class="definition-box" style="border-left-color: #ffb7b2; background: #fff5f5;">
+                <h2 style="color: #ff8f00;">🐱 Scratch คืออะไร?</h2>
+                <p>ภาษาโปรแกรมที่เข้าใจง่าย ใช้การลากวางบล็อกคำสั่ง (Block-based) เหมือนต่อจิ๊กซอว์
+                    เหมาะสำหรับผู้เริ่มต้น เพื่อสร้างเกม แอนิเมชัน และเรื่องราวโต้ตอบได้</p>
+            </div>
+
+            <div class="analysis-box mt-4 text-left">
+                <h3>🚀 การใช้งานเบื้องต้น</h3>
+                <p>เริ่มต้นสร้างสรรค์ผลงานได้ง่ายๆ เพียง 3 ขั้นตอน:</p>
+                <ol style="padding-left: 20px; margin-top: 10px;">
+                    <li><strong>เข้าสู่เว็บไซต์:</strong> ไปที่ <a href="https://scratch.mit.edu" target="_blank"
+                            style="color: var(--primary-color);">scratch.mit.edu</a> แล้วกดปุ่ม "Create" (สร้าง)</li>
+                    <li><strong>เลือกตัวละคร (Sprite):</strong> ลบแมวส้มตัวเดิมออก หรือเพิ่มตัวละครใหม่ที่ชอบ</li>
+                    <li><strong>ลากวางคำสั่ง:</strong> เลือกบล็อกคำสั่งจากแถบด้านซ้าย มาวางต่อกันในพื้นที่ทำงาน</li>
+                    <li><strong>รันโปรแกรม:</strong> กดธงเขียว 🚩 เพื่อดูผลลัพธ์</li>
+                </ol>
+            </div>
+
+            <div class="video-container mt-4">
+                <h3>🎥 วิดีโอสอนใช้งาน Scratch เบื้องต้น</h3>
+                <div
+                    style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.2);">
+                    <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
+                        src="https://www.youtube.com/embed/IPK9ckaziKk" title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen></iframe>
+                </div>
+                <p style="font-size: 0.9rem; margin-top: 10px; color: #666;">ขอบคุณสื่อการสอนจาก: KRUDOOK-SATITNRRU</p>
+            </div>
+        </section>
+
+        <!-- 2. Main Components -->
+        <section class="detail-section">
+            <div class="section-title">
+                <h2>2. ส่วนประกอบหลักของ Scratch</h2>
+            </div>
+            <div class="grid-2">
+                <div class="usage-card">
+                    <h3>🎭 เครื่องมือ (Tools)</h3>
+                    <ul>
+                        <li><strong>Stage (เวที):</strong> พื้นที่แสดงผลการทำงาน</li>
+                        <li><strong>Sprite (ตัวละคร):</strong> ตัวละครที่เราสั่งการ (แมวส้ม)</li>
+                        <li><strong>Script (พื้นที่เขียนโค้ด):</strong> พื้นที่วางบล็อกคำสั่ง</li>
+                        <li><strong>Backdrop (ฉากหลัง):</strong> เปลี่ยนบรรยากาศของงาน</li>
+                    </ul>
+                </div>
+                <div class="usage-card">
+                    <h3>🧱 กลุ่มบล็อกคำสั่ง (Code Blocks)</h3>
+                    <div class="text-left mt-3">
+                        <span
+                            style="background:#4C97FF; color:white; padding: 2px 8px; border-radius: 4px;">Motion</span>
+                        การเคลื่อนที่<br>
+                        <span
+                            style="background:#9966FF; color:white; padding: 2px 8px; border-radius: 4px; margin-top:5px; display:inline-block;">Looks</span>
+                        รูปลักษณ์/คำพูด<br>
+                        <span
+                            style="background:#D65CD6; color:white; padding: 2px 8px; border-radius: 4px; margin-top:5px; display:inline-block;">Sound</span>
+                        เสียง<br>
+                        <span
+                            style="background:#FFAB19; color:white; padding: 2px 8px; border-radius: 4px; margin-top:5px; display:inline-block;">Events</span>
+                        เหตุการณ์ (ธงเขียว)<br>
+                        <span
+                            style="background:#FFAB19; color:white; padding: 2px 8px; border-radius: 4px; margin-top:5px; display:inline-block;">Control</span>
+                        การควบคุม (Loop, If)<br>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Creating Works -->
+        <section class="detail-section">
+            <div class="section-title">
+                <h2>3. การสร้างชิ้นงานง่ายๆ</h2>
+            </div>
+            <div class="grid-2">
+                <div class="component-card">
+                    <i class="fas fa-gamepad icon-lg" style="color: #4C97FF;"></i>
+                    <h3>สร้างเกม 🎮</h3>
+                    <p>เช่น เกมเก็บเหรียญ, เกมหลบสิ่งกีดขวาง</p>
+                </div>
+                <div class="component-card">
+                    <i class="fas fa-film icon-lg" style="color: #9966FF;"></i>
+                    <h3>แอนิเมชัน 🎬</h3>
+                    <p>สร้างการ์ตูนเคลื่อนไหว เล่าเรื่องราว หรือ การ์ดอวยพร</p>
+                </div>
+            </div>
+
+            <div class="video-container mt-4 text-center">
+                <h3>🎥 ตัวอย่างการสร้างเกมง่ายๆ</h3>
+                <div
+                    style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.2);">
+                    <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
+                        src="https://www.youtube.com/embed/XIYuEKr5V2E" title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen></iframe>
+                </div>
+                <p style="font-size: 0.9rem; margin-top: 10px; color: #666;">ขอบคุณสื่อการสอนจาก: ซันสร้างสื่อ
+                    สื่อสร้างสรรค์</p>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>วิชาวิทยาการคำนวณ ม.1 - ภาคเรียนที่ 2 บทที่ 2</p>
+    </footer>
+
+</body>
+
+</html>
